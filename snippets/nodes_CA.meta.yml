@@ -6,12 +6,6 @@ proxies:
   server: 51.222.141.125
   type: ss
 - cipher: aes-256-gcm
-  name: '🇨🇦[www.v2nodes.com] ss-CA-1559... #1'
-  password: cdBIDV42DCwnfIN
-  port: 8118
-  server: 51.79.85.185
-  type: ss
-- cipher: aes-256-gcm
   name: 🇨🇦[www.v2nodes.com] ss-CA-1557...
   password: kDWvXYZoTBcGkC4
   port: 8882
@@ -36,3 +30,35 @@ proxies:
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇨🇦 加拿大 | CAN #1'
+  network: xhttp
+  port: 443
+  server: c5.j-8.de5.net
+  servername: c5.j-8.de5.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 67228734-b4a5-4cf2-993a-d8f4b2d2fff4
+  xhttp-opts:
+    host: c5.j-8.de5.net
+    mode: auto
+    path: /b0PlO0YzITEiva1SSrrBVX
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇨🇦 加拿大 | CAN #2'
+  network: xhttp
+  port: 443
+  server: c8.j-8.de5.net
+  servername: c8.j-8.de5.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 67228734-b4a5-4cf2-993a-d8f4b2d2fff4
+  xhttp-opts:
+    host: c8.j-8.de5.net
+    mode: auto
+    path: /b0PlO0YzITEiva1SSrrBVX
