@@ -97,51 +97,168 @@ proxies:
   type: ss
 - alpn:
   - h3
+  auth-str: dongtaiwang.com
+  down: 20 Mbps
+  name: 🇺🇸US_1|1.1MB/s
+  port: 35678
+  protocol: udp
+  server: 204.202.24.21
+  skip-cert-verify: true
+  sni: www.bing.com
+  type: hysteria
+  up: 20 Mbps
+  x-toolall-mihomo: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '100'
+  name: 🇺🇸US_2|1023KB/s
+  port: 35678
+  server: 204.202.24.20
+  skip-cert-verify: true
+  type: hysteria
+  up: '100'
+  x-toolall-mihomo: true
+- name: 🇺🇸US_3|1.1MB/s
+  network: ws
+  port: 80
+  server: www.hcaptcha.com
+  type: vless
+  udp: true
+  uuid: 42c5efc2-9479-49c3-8f4a-88855427cb0c
+  ws-opts:
+    headers:
+      Host: worker3.cipek2755.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/69.0.3497.100 Safari/537.36
+    path: /
+  xudp: true
+- cipher: chacha20-ietf-poly1305
+  name: '🇷🇺 俄罗斯 | RUS #1'
+  password: wVLeGJNfDXwqQflLCSryq2
+  port: 41697
+  server: 31.77.143.194
+  type: ss
+  udp: true
+- name: '🇺🇸 美国 | USA #1'
+  network: ws
+  port: 8443
+  server: 192.9.228.125
+  tls: false
+  type: vless
+  udp: true
+  uuid: a71a3430-f22e-4317-b0c8-6dadf2b2c9e4
+  ws-opts:
+    headers:
+      Host: 192.9.228.125
+    path: /
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #2'
+  network: ws
+  port: 443
+  server: 104.18.99.69
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+- name: '🇺🇸 美国 | USA #3'
+  network: ws
+  port: 8443
+  server: 209.141.46.247
+  tls: false
+  type: vless
+  udp: true
+  uuid: 9b5d497d-06fd-4a0a-b4de-650d1a21e384
+  ws-opts:
+    headers:
+      Host: 209.141.46.247
+    path: /
+- cipher: aes-256-gcm
+  name: '🇺🇸 美国 | USA #5'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 66.163.114.246
+  type: ss
+- name: '🇺🇸 美国 | USA #6'
+  network: ws
+  port: 443
+  server: 192.9.150.46
+  tls: false
+  type: vless
+  udp: true
+  uuid: ac1b5675-ee9a-4501-82e9-49f1944d7aa0
+  ws-opts:
+    headers:
+      Host: 192.9.150.46
+    path: /
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: 🇺🇸 美国 | USA 7
+  port: 55590
+  server: hs.tkgcloud.cn
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 0ce793cc-4078-4518-960a-892130488fd0
+- alpn:
+  - h3
   auth-str: github.com/Alvin9999-newpac/fanqiang
   auth_str: github.com/Alvin9999-newpac/fanqiang
   down: 55
-  name: 🇺🇸 美国 | USA
+  name: 🇺🇸 美国 | USA 8
   port: 22335
   server: 198.200.57.142
   skip-cert-verify: true
   sni: bing.com
   type: hysteria
   up: 11
-- alpn:
-  - ''
-  alterId: 0
-  cipher: auto
-  name: 🇺🇸 美国 | USA 2
-  port: 55590
-  server: hs.tkgcloud.cn
-  skip-cert-verify: true
+- name: '🇺🇸 美国 | USA #8'
+  network: ws
+  port: 8443
+  server: 45.61.188.158
   tls: false
-  type: vmess
+  type: vless
   udp: true
-  uuid: 0ce793cc-4078-4518-960a-892130488fd0
+  uuid: 609a5fff-733e-4ceb-b8c5-fb5b6da89382
+  ws-opts:
+    headers:
+      Host: 45.61.188.158
+    path: /
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #9'
+  network: ws
+  port: 443
+  server: 172.67.67.89
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
 - alterId: 0
   cipher: auto
-  name: '🇺🇸 美国 | USA #1'
+  name: '🇺🇸 美国 | USA #7'
   network: tcp
   port: 55590
   server: hs.tkgcloud.cn
   tls: false
   type: vmess
   uuid: 0ce793cc-4078-4518-960a-892130488fd0
-- name: US_speednode_0170
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: US_speednode_0179
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: US_speednode_0214
   password: None
   port: 9002
